@@ -24,6 +24,7 @@
     "android": {
       "package": "com.saivenkat.focustime",
       "versionCode": 1,
+      "backgroundColor": "#0F172A",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0F172A"
@@ -41,6 +42,11 @@
           "iosAppId": "ca-app-pub-3940256099942544~1458002511"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bf2154c5-ee90-472a-99f8-3bb599c4c834"
+      }
+    }
   }
 }
